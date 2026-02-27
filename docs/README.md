@@ -21,7 +21,7 @@ React의 핵심 개념(상태 관리, 컴포넌트 설계, 최적화)을 실습�
 | 구분 | 기술 | 선택 이유 |
 |------|------|-----------|
 | 빌드 도구 | **Vite** | 빠른 HMR, 간결한 설정 |
-| UI 라이브러리 | **React 18** | 학습 대상 |
+| UI 라이브러리 | **React 19** | 학습 대상, Vite 기본 설치 버전 |
 | 언어 | **TypeScript** | 타입 안정성, 자동완성 지원 |
 | Drag & Drop | **@dnd-kit** | 경량, React 친화적, 다중 컨테이너 지원 |
 | 스타일링 | **CSS Variables + CSS Modules** | 다크모드 전환 + 컴포넌트별 스코핑 |
@@ -31,8 +31,8 @@ React의 핵심 개념(상태 관리, 컴포넌트 설계, 최적화)을 실습�
 ```json
 {
   "dependencies": {
-    "react": "^18.x",
-    "react-dom": "^18.x",
+    "react": "^19.x",
+    "react-dom": "^19.x",
     "@dnd-kit/core": "^6.x",
     "@dnd-kit/sortable": "^8.x",
     "@dnd-kit/utilities": "^3.x"
