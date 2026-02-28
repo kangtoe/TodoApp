@@ -24,7 +24,7 @@ React의 핵심 개념(상태 관리, 컴포넌트 설계, 최적화)을 실습�
 | UI 라이브러리 | **React 19** | 학습 대상, Vite 기본 설치 버전 |
 | 언어 | **TypeScript** | 타입 안정성, 자동완성 지원 |
 | Drag & Drop | **@dnd-kit** | 경량, React 친화적, 다중 컨테이너 지원 |
-| 스타일링 | **CSS Variables + CSS Modules** | 다크모드 전환 + 컴포넌트별 스코핑 |
+| 스타일링 | **Tailwind CSS v4** | 유틸리티 퍼스트, OKLCH 색공간 활용 |
 | 저장소 | **LocalStorage** | 별도 백엔드 없이 데이터 영속화 |
 
 ### 의존성 목록
@@ -39,8 +39,8 @@ React의 핵심 개념(상태 관리, 컴포넌트 설계, 최적화)을 실습�
   },
   "devDependencies": {
     "typescript": "^5.x",
-    "@vitejs/plugin-react": "^4.x",
-    "vite": "^6.x"
+    "@vitejs/plugin-react": "^5.x",
+    "vite": "^7.x"
   }
 }
 ```
